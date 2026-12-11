@@ -246,6 +246,19 @@ h2,.t-section{font-family:var(--fs);font-size:clamp(18px,3.8vh,28px);font-weight
 .rate-pill.wa{background:#25d366;color:#fff;border-color:#25d366}
 .rate-pill:hover{transform:translateY(-1px);box-shadow:0 4px 12px rgba(0,0,0,.35)}
 
+/* ALL-ROUNDER MASALA GUIDE (SPREAD 06) */
+.page-content.masala-guide-content{justify-content:space-between;padding:clamp(5px,1.05vh,12px) clamp(7px,1.4vw,14px)!important;gap:clamp(2px,.5vh,6px)!important}
+.masala-guide-kicker{color:var(--rust);letter-spacing:1.8px;font-size:clamp(5px,.9vh,7px);margin:0 0 1px 0}
+.masala-guide-title{font-family:var(--fs);font-size:clamp(10px,1.85vh,16px)!important;color:var(--earth);font-weight:600;line-height:1.05!important;margin:0}
+.masala-cards-col{display:flex;flex-direction:column;gap:clamp(4px,.8vh,9px);flex:1;justify-content:center}
+.masala-card{background:rgba(253,249,242,.96);border:0.5px solid rgba(201,150,58,.26);border-top:2px solid var(--gold);border-radius:6px;padding:clamp(4px,.8vh,9px) clamp(6px,1.2vw,11px);box-shadow:0 2px 8px rgba(0,0,0,.06);display:flex;flex-direction:column;gap:clamp(1.5px,.35vh,4px)}
+.masala-card.accent-rust{border-top-color:var(--rust)}
+.masala-card-head{display:flex;align-items:center;justify-content:space-between;gap:4px;flex-wrap:nowrap}
+.masala-title{font-family:var(--fn);font-size:clamp(4.6px,.88vh,7px);font-weight:700;letter-spacing:.15px;text-transform:uppercase;color:var(--rust);margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.masala-card.accent-rust .masala-title{color:var(--earth)}
+.masala-card-head .dist-rate-tag{flex-shrink:0;font-size:clamp(4.6px,.85vh,6.6px);padding:1px 4px}
+.masala-copy{font-family:var(--fn);font-size:clamp(5px,1.02vh,8px);font-weight:400;line-height:1.27;color:rgba(36,22,17,.94);margin:0}
+
 /* RATE SHEET MODAL */
 .rate-modal{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;padding:clamp(8px,2vw,16px);opacity:0;transition:opacity 0.25s ease}
 .rate-modal.open{display:flex;opacity:1}
@@ -323,7 +336,7 @@ h2,.t-section{font-family:var(--fs);font-size:clamp(18px,3.8vh,28px);font-weight
 .btn:hover{background:rgba(168,67,31,.22);border-color:var(--rust);color:var(--gold-lt);transform:scale(1.1);box-shadow:0 0 16px rgba(168,67,31,.22)}
 .btn:active{transform:scale(.93)}
 .page-indicator{font-family:var(--fs);font-size:clamp(11px,1.6vw,14px);color:var(--sand);opacity:.58;letter-spacing:3px;min-width:92px;text-align:center;user-select:none}
-.thumbnails{display:flex;gap:5px;align-items:center;max-width:min(440px,44vw);overflow:hidden}
+.thumbnails{display:flex;gap:4px;align-items:center;max-width:min(490px,48vw);overflow:hidden}
 .thumb{width:clamp(18px,2.8vw,25px);height:clamp(28px,4.4vw,38px);border-radius:3px;overflow:hidden;cursor:pointer;opacity:.30;border:1px solid transparent;transition:all .2s ease;background:var(--cream);flex-shrink:0;touch-action:manipulation;user-select:none}
 .thumb:hover{opacity:.62;transform:translateY(-1px)}
 .thumb.active{opacity:1;border-color:var(--gold);box-shadow:0 0 8px rgba(201,150,58,.42),0 2px 8px rgba(0,0,0,.28);transform:translateY(-1px)}
@@ -445,76 +458,84 @@ h2,.t-section{font-family:var(--fs);font-size:clamp(18px,3.8vh,28px);font-weight
         <span class="category-card-badge">05</span>
       </div>
       <div class="category-card" data-spread="10" onclick="flipToSpread(10); closeCategoryModal();">
+        <div class="category-card-icon">🥣</div>
+        <div class="category-card-info">
+          <div class="category-card-title">All-Rounder Masala Guide</div>
+          <div class="category-card-sub">Kitchen, Goda, Kanda-Lasoon &amp; Bhajani</div>
+        </div>
+        <span class="category-card-badge">06</span>
+      </div>
+      <div class="category-card" data-spread="12" onclick="flipToSpread(12); closeCategoryModal();">
         <div class="category-card-icon">🌾</div>
         <div class="category-card-info">
           <!-- <div class="category-card-title">Stone-Ground Flours</div> -->
           <div class="category-card-sub">Thalipeeth, Wheat, Jowar, Ragi &amp; Jawas</div>
         </div>
-        <span class="category-card-badge">06</span>
+        <span class="category-card-badge">07</span>
       </div>
-      <div class="category-card" data-spread="12" onclick="flipToSpread(12); closeCategoryModal();">
+      <div class="category-card" data-spread="14" onclick="flipToSpread(14); closeCategoryModal();">
         <div class="category-card-icon">🍚</div>
         <div class="category-card-info">
           <div class="category-card-title">Aromatic Rice Collection</div>
           <div class="category-card-sub">Ambemohar, Indrayani, Basmati &amp; Kolam</div>
         </div>
-        <span class="category-card-badge">07</span>
+        <span class="category-card-badge">08</span>
       </div>
-      <div class="category-card" data-spread="14" onclick="flipToSpread(14); closeCategoryModal();">
+      <div class="category-card" data-spread="16" onclick="flipToSpread(16); closeCategoryModal();">
         <div class="category-card-icon">🫘</div>
         <div class="category-card-info">
           <div class="category-card-title">Farm-Fresh Pulses</div>
           <div class="category-card-sub">Chana, Moong, Toor, Urad, Rajma &amp; Vaal</div>
         </div>
-        <span class="category-card-badge">08</span>
+        <span class="category-card-badge">09</span>
       </div>
-      <div class="category-card" data-spread="16" onclick="flipToSpread(16); closeCategoryModal();">
+      <div class="category-card" data-spread="18" onclick="flipToSpread(18); closeCategoryModal();">
         <div class="category-card-icon">🧼</div>
         <div class="category-card-info">
           <div class="category-card-title">Aabha Botanical Soaps</div>
           <div class="category-card-sub">Neem, Sandalwood &amp; Multani</div>
         </div>
-        <span class="category-card-badge">09</span>
+        <span class="category-card-badge">10</span>
       </div>
-      <div class="category-card" data-spread="18" onclick="flipToSpread(18); closeCategoryModal();">
+      <div class="category-card" data-spread="20" onclick="flipToSpread(20); closeCategoryModal();">
         <div class="category-card-icon">⭐</div>
         <div class="category-card-info">
           <div class="category-card-title">Why Choose Kalyaani</div>
           <div class="category-card-sub">100% Organic &amp; Women-Empowered</div>
         </div>
-        <span class="category-card-badge">10</span>
+        <span class="category-card-badge">11</span>
       </div>
-      <div class="category-card" data-spread="20" onclick="flipToSpread(20); closeCategoryModal();">
+      <div class="category-card" data-spread="22" onclick="flipToSpread(22); closeCategoryModal();">
         <div class="category-card-icon">🏭</div>
         <div class="category-card-info">
           <div class="category-card-title">Manufacturing Process</div>
           <div class="category-card-sub">Soil to Shelf Quality Control</div>
         </div>
-        <span class="category-card-badge">11</span>
+        <span class="category-card-badge">12</span>
       </div>
-      <div class="category-card" data-spread="22" onclick="flipToSpread(22); closeCategoryModal();">
+      <div class="category-card" data-spread="24" onclick="flipToSpread(24); closeCategoryModal();">
         <div class="category-card-icon">📋</div>
         <div class="category-card-info">
           <div class="category-card-title">Product Rate List</div>
           <div class="category-card-sub">54 Items · Wholesale &amp; Distributor Rates</div>
         </div>
-        <span class="category-card-badge">12</span>
+        <span class="category-card-badge">13</span>
       </div>
-      <div class="category-card" data-spread="24" onclick="flipToSpread(24); closeCategoryModal();">
+      <div class="category-card" data-spread="26" onclick="flipToSpread(26); closeCategoryModal();">
         <div class="category-card-icon">📞</div>
         <div class="category-card-info">
           <div class="category-card-title">Dealer &amp; Distributor Enquiry</div>
           <div class="category-card-sub"> Maharashtra · Contact Us</div>
         </div>
-        <span class="category-card-badge">13</span>
+        <span class="category-card-badge">14</span>
       </div>
-      <div class="category-card" data-spread="26" onclick="flipToSpread(26); closeCategoryModal();">
+      <div class="category-card" data-spread="28" onclick="flipToSpread(28); closeCategoryModal();">
         <div class="category-card-icon">🙏</div>
         <div class="category-card-info">
           <div class="category-card-title">With Gratitude</div>
           <div class="category-card-sub">Thank You &amp; Closing Blessing</div>
         </div>
-        <span class="category-card-badge">14</span>
+        <span class="category-card-badge">15</span>
       </div>
     </div>
   </div>
@@ -977,7 +998,7 @@ h2,.t-section{font-family:var(--fs);font-size:clamp(18px,3.8vh,28px);font-weight
     <button aria-label="Previous page" class="btn" id="prevBtn">↑</button>
     <div class="thumbnails" id="thumbStrip" role="list" aria-label="Page thumbnails"></div>
     <div class="progress-track" role="progressbar" aria-label="Reading progress"><div class="progress-fill" id="progressFill"></div></div>
-    <div class="page-indicator" id="pageIndicator" aria-live="polite">1-2 / 28</div>
+    <div class="page-indicator" id="pageIndicator" aria-live="polite">1-2 / 30</div>
     <button aria-label="Next page" class="btn" id="nextBtn">↓</button>
   </nav>
   <div class="rate-spread-bar" id="rateSpreadBar" hidden>
@@ -1127,12 +1148,13 @@ This belief defines the cow as the Nation's Establishment
       <span class="kicker" style="font-size:clamp(6px,1.1vh,7.2px);letter-spacing:1.5px;color:var(--earth)">Heritage &amp; Staples</span>
       <span style="font-family:var(--fs);font-size:clamp(7px,1.2vh,8px);color:var(--gold);font-style:italic">Section I</span>
     </div>
-    <ul class="toc-list" style="margin-top:2px;gap:3px">
-      <li class="toc-item" onclick="flipToSpread(2)" style="cursor:pointer"><span class="toc-name" style="font-size:clamp(6.5px,1.2vh,8px)">01. Philosophy, Vision &amp; Core Values</span><span class="toc-dots"></span><span class="toc-num" style="font-size:clamp(8px,1.4vh,10px)">02</span></li>
-      <li class="toc-item" onclick="flipToSpread(6)" style="cursor:pointer"><span class="toc-name" style="font-size:clamp(6.5px,1.2vh,8px)">02. Pure Gir Cow A2 &amp; Buffalo Ghee</span><span class="toc-dots"></span><span class="toc-num" style="font-size:clamp(8px,1.4vh,10px)">04</span></li>
-      <li class="toc-item" onclick="flipToSpread(8)" style="cursor:pointer"><span class="toc-name" style="font-size:clamp(6.5px,1.2vh,8px)">03. Authentic Masale &amp; Organic Turmeric</span><span class="toc-dots"></span><span class="toc-num" style="font-size:clamp(8px,1.4vh,10px)">05</span></li>
-      <li class="toc-item" onclick="flipToSpread(10)" style="cursor:pointer"><span class="toc-name" style="font-size:clamp(6.5px,1.2vh,8px)">04. Traditional  Flours</span><span class="toc-dots"></span><span class="toc-num" style="font-size:clamp(8px,1.4vh,10px)">06</span></li>
-      <li class="toc-item" onclick="flipToSpread(12)" style="cursor:pointer"><span class="toc-name" style="font-size:clamp(6.5px,1.2vh,8px)">05. Aromatic Rice &amp; Sticky Tukda</span><span class="toc-dots"></span><span class="toc-num" style="font-size:clamp(8px,1.4vh,10px)">07</span></li>
+    <ul class="toc-list" style="margin-top:2px;gap:2.5px">
+      <li class="toc-item" onclick="flipToSpread(2)" style="cursor:pointer"><span class="toc-name" style="font-size:clamp(6.3px,1.15vh,7.8px)">01. Philosophy, Vision &amp; Core Values</span><span class="toc-dots"></span><span class="toc-num" style="font-size:clamp(7.8px,1.35vh,9.5px)">02</span></li>
+      <li class="toc-item" onclick="flipToSpread(6)" style="cursor:pointer"><span class="toc-name" style="font-size:clamp(6.3px,1.15vh,7.8px)">02. Pure Gir Cow A2 &amp; Buffalo Ghee</span><span class="toc-dots"></span><span class="toc-num" style="font-size:clamp(7.8px,1.35vh,9.5px)">04</span></li>
+      <li class="toc-item" onclick="flipToSpread(8)" style="cursor:pointer"><span class="toc-name" style="font-size:clamp(6.3px,1.15vh,7.8px)">03. Authentic Masale &amp; Organic Turmeric</span><span class="toc-dots"></span><span class="toc-num" style="font-size:clamp(7.8px,1.35vh,9.5px)">05</span></li>
+      <li class="toc-item" onclick="flipToSpread(10)" style="cursor:pointer"><span class="toc-name" style="font-size:clamp(6.3px,1.15vh,7.8px)">04. All-Rounder Masala &amp; Bhajani Guide</span><span class="toc-dots"></span><span class="toc-num" style="font-size:clamp(7.8px,1.35vh,9.5px)">06</span></li>
+      <li class="toc-item" onclick="flipToSpread(12)" style="cursor:pointer"><span class="toc-name" style="font-size:clamp(6.3px,1.15vh,7.8px)">05. Traditional Flours</span><span class="toc-dots"></span><span class="toc-num" style="font-size:clamp(7.8px,1.35vh,9.5px)">07</span></li>
+      <li class="toc-item" onclick="flipToSpread(14)" style="cursor:pointer"><span class="toc-name" style="font-size:clamp(6.3px,1.15vh,7.8px)">06. Aromatic Rice &amp; Sticky Tukda</span><span class="toc-dots"></span><span class="toc-num" style="font-size:clamp(7.8px,1.35vh,9.5px)">08</span></li>
     </ul>
   </div>
 
@@ -1150,11 +1172,11 @@ This belief defines the cow as the Nation's Establishment
       <span style="font-family:var(--fs);font-size:clamp(7px,1.2vh,8px);color:var(--gold);font-style:italic">Section II</span>
     </div>
     <ul class="toc-list" style="margin-top:2px;gap:3px">
-      <li class="toc-item" onclick="flipToSpread(14)" style="cursor:pointer"><span class="toc-name" style="font-size:clamp(6.5px,1.2vh,8px)">06. Farm-Fresh Pulses &amp; Ancient Grains</span><span class="toc-dots"></span><span class="toc-num" style="font-size:clamp(8px,1.4vh,10px)">08</span></li>
-      <li class="toc-item" onclick="flipToSpread(16)" style="cursor:pointer"><span class="toc-name" style="font-size:clamp(6.5px,1.2vh,8px)">07. Aabha Botanical Soaps &amp; Skincare</span><span class="toc-dots"></span><span class="toc-num" style="font-size:clamp(8px,1.4vh,10px)">09</span></li>
-      <li class="toc-item" onclick="flipToSpread(18)" style="cursor:pointer"><span class="toc-name" style="font-size:clamp(6.5px,1.2vh,8px)">08. Why Choose Kalyaani &amp; Process</span><span class="toc-dots"></span><span class="toc-num" style="font-size:clamp(8px,1.4vh,10px)">10</span></li>
-      <li class="toc-item" onclick="flipToSpread(22)" style="cursor:pointer"><span class="toc-name" style="font-size:clamp(6.5px,1.2vh,8px)">09. Authorized Product Rate List</span><span class="toc-dots"></span><span class="toc-num" style="font-size:clamp(8px,1.4vh,10px)">12</span></li>
-      <li class="toc-item" onclick="flipToSpread(24)" style="cursor:pointer"><span class="toc-name" style="font-size:clamp(6.5px,1.2vh,8px)">10. Community, Partnerships &amp; Contact</span><span class="toc-dots"></span><span class="toc-num" style="font-size:clamp(8px,1.4vh,10px)">13</span></li>
+      <li class="toc-item" onclick="flipToSpread(16)" style="cursor:pointer"><span class="toc-name" style="font-size:clamp(6.5px,1.2vh,8px)">07. Farm-Fresh Pulses &amp; Ancient Grains</span><span class="toc-dots"></span><span class="toc-num" style="font-size:clamp(8px,1.4vh,10px)">09</span></li>
+      <li class="toc-item" onclick="flipToSpread(18)" style="cursor:pointer"><span class="toc-name" style="font-size:clamp(6.5px,1.2vh,8px)">08. Aabha Botanical Soaps &amp; Skincare</span><span class="toc-dots"></span><span class="toc-num" style="font-size:clamp(8px,1.4vh,10px)">10</span></li>
+      <li class="toc-item" onclick="flipToSpread(20)" style="cursor:pointer"><span class="toc-name" style="font-size:clamp(6.5px,1.2vh,8px)">09. Why Choose Kalyaani &amp; Process</span><span class="toc-dots"></span><span class="toc-num" style="font-size:clamp(8px,1.4vh,10px)">11</span></li>
+      <li class="toc-item" onclick="flipToSpread(24)" style="cursor:pointer"><span class="toc-name" style="font-size:clamp(6.5px,1.2vh,8px)">10. Authorized Product Rate List</span><span class="toc-dots"></span><span class="toc-num" style="font-size:clamp(8px,1.4vh,10px)">13</span></li>
+      <li class="toc-item" onclick="flipToSpread(26)" style="cursor:pointer"><span class="toc-name" style="font-size:clamp(6.5px,1.2vh,8px)">11. Community, Partnerships &amp; Contact</span><span class="toc-dots"></span><span class="toc-num" style="font-size:clamp(8px,1.4vh,10px)">14</span></li>
     </ul>
   </div>
 
@@ -1290,80 +1312,95 @@ This belief defines the cow as the Nation's Establishment
 </div></div></div>
 
 <div class="stf__item" style="--page-bg:url('wats.jpeg')"><div class="page catalog-page page-10">
-<div class="page-bg page-bg-split ov-med"></div><div class="page-inner-border"></div>
-<div class="page-content" style="justify-content:flex-start;padding:clamp(8px,1.8vw,14px);gap:clamp(3px,0.6vh,6px)">
-  
-  <!-- 4 Spice Description Grid -->
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:4px">
-    
-    <!-- Goda Masala -->
-    <div class="panel" style="background:rgba(253,249,242,0.95);border-top:2px solid var(--gold);padding:clamp(3px,0.8vw,5px) clamp(4px,1vw,6px);border-radius:4px;display:flex;flex-direction:column;gap:1px">
-      <div style="display:flex;align-items:center;justify-content:space-between;gap:2px;flex-wrap:wrap">
-        <p class="kicker" style="color:var(--rust);margin:0;font-size:clamp(5.8px,1.05vh,6.8px);letter-spacing:0.8px">Goda Masala (गोडा)</p>
-        <span class="dist-rate-tag">Dist. ₹427.50 / 250g</span>
-      </div>
-      <p class="body-copy" style="font-size:clamp(5.5px,1vh,6.5px);line-height:1.22;color:rgba(36,22,17,0.92);margin:0">
-        Signature Maharashtrian aromatic whole spices, dagadphool, dry coconut &amp; sesame. Ideal for Amti, Dal &amp; Pulao.
-      </p>
+<div class="page-bg page-bg-split ov-light"></div><div class="page-inner-border"></div>
+<div class="page-content" style="justify-content:flex-end;padding:clamp(8px,1.8vw,14px);gap:4px">
+  <div class="panel" style="background:rgba(253,249,242,0.86);border:1px solid rgba(201,150,58,0.34);border-radius:8px;padding:clamp(5px,1.1vh,8px) clamp(8px,1.5vw,12px);box-shadow:0 6px 20px rgba(0,0,0,0.22);display:flex;flex-direction:column;gap:2.5px">
+    <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:0.5px solid rgba(201,150,58,0.25);padding-bottom:2px">
+      <p class="kicker" style="font-size:clamp(5.6px,1vh,6.8px);letter-spacing:1.2px;color:var(--earth);margin:0">Organic Haldi &amp; Purity Lock</p>
+      <span style="font-family:var(--fs);font-size:clamp(6.4px,1.1vh,7.6px);color:var(--rust);font-style:italic;font-weight:600">Next Page: Masala Guide ↓</span>
     </div>
-
-    <!-- Kanda Lasoon Masala -->
-    <div class="panel" style="background:rgba(253,249,242,0.95);border-top:2px solid var(--rust);padding:clamp(3px,0.8vw,5px) clamp(4px,1vw,6px);border-radius:4px;display:flex;flex-direction:column;gap:1px">
-      <div style="display:flex;align-items:center;justify-content:space-between;gap:2px;flex-wrap:wrap">
-        <p class="kicker" style="color:var(--earth);margin:0;font-size:clamp(5.8px,1.05vh,6.8px);letter-spacing:0.8px">Kanda Lasoon (कांदा लसूण)</p>
-        <span class="dist-rate-tag">Dist. ₹360 / 250g</span>
-      </div>
-      <p class="body-copy" style="font-size:clamp(5.5px,1vh,6.5px);line-height:1.22;color:rgba(36,22,17,0.92);margin:0">
-        Authentic bold roasted onion-garlic spicy zest blend. Perfect punch for Misal, Usal, Sukka &amp; spicy curries.
-      </p>
-    </div>
-
-    <!-- All-Rounder Kitchen Masala -->
-    <div class="panel" style="background:rgba(253,249,242,0.95);border-top:2px solid var(--gold);padding:clamp(3px,0.8vw,5px) clamp(4px,1vw,6px);border-radius:4px;display:flex;flex-direction:column;gap:1px">
-      <div style="display:flex;align-items:center;justify-content:space-between;gap:2px;flex-wrap:wrap">
-        <p class="kicker" style="color:var(--rust);margin:0;font-size:clamp(5.8px,1.05vh,6.8px);letter-spacing:0.8px">Kitchen Masala (ऑल-राउंडर)</p>
-        <span class="dist-rate-tag">Dist. ₹405 / 250g</span>
-      </div>
-      <p class="body-copy" style="font-size:clamp(5.5px,1vh,6.5px);line-height:1.22;color:rgba(36,22,17,0.92);margin:0">
-        Everyday master blend crafted with 15+ satvik spices. Adds fragrant depth and richness to daily gravies and dry sabzis.
-      </p>
-    </div>
-
-    <!-- Organic Turmeric -->
-    <div class="panel" style="background:rgba(253,249,242,0.95);border-top:2px solid var(--rust);padding:clamp(3px,0.8vw,5px) clamp(4px,1vw,6px);border-radius:4px;display:flex;flex-direction:column;gap:1px">
-      <div style="display:flex;align-items:center;justify-content:space-between;gap:2px;flex-wrap:wrap">
-        <p class="kicker" style="color:var(--earth);margin:0;font-size:clamp(5.8px,1.05vh,6.8px);letter-spacing:0.8px">Organic Haldi (सेंद्रिय हळद)</p>
-        <span class="dist-rate-tag">Dist. ₹216 / 250g</span>
-      </div>
-      <p class="body-copy" style="font-size:clamp(5.5px,1vh,6.5px);line-height:1.22;color:rgba(36,22,17,0.92);margin:0">
-        High curcumin content (&gt;5%), sun-dried &amp; cold-pounded. Pure golden radiance, natural immunity &amp; vitality booster.
-      </p>
-    </div>
-
+    <p style="font-family:var(--fn);font-size:clamp(5.4px,0.98vh,6.8px);line-height:1.28;color:#3D2B1F;margin:0;text-align:center">
+      <strong>Organic Haldi (₹216 / 250g):</strong> High curcumin (&gt;5%), sun-dried &amp; cold-pounded · 🚫 No Additives · ✨ Rich Essential Oils
+    </p>
+    <p style="font-family:var(--fs);font-size:clamp(6.6px,1.15vh,7.8px);font-style:italic;color:#4a3222;text-align:center;margin:0">
+      &ldquo;Every pinch brings the authentic warmth and aroma of grandmother's kitchen.&rdquo;
+    </p>
   </div>
-
-  <!-- Quality Assurance & Packaging Badge -->
-  <div class="panel" style="background:rgba(255,255,255,0.95);border:0.5px solid rgba(201,150,58,0.25);border-radius:6px;padding:clamp(3px,0.8vw,5px) clamp(4px,1vw,6px);display:flex;flex-direction:column;gap:2px">
-    <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:0.5px solid rgba(201,150,58,0.2);padding-bottom:1px">
-      <p class="kicker" style="font-size:clamp(5.8px,1.05vh,6.8px);letter-spacing:1.5px;color:var(--earth);margin:0">Purity &amp; Freshness Lock</p>
-      <span style="font-family:var(--fs);font-size:clamp(6.5px,1.1vh,7.5px);color:var(--gold);font-style:italic">Front &amp; Back Seal</span>
-    </div>
-    <div style="display:flex;flex-wrap:wrap;gap:2px 4px;justify-content:center;margin-top:1px">
-      <!-- <span class="value-chip" style="font-size:clamp(5.5px,1vh,6.5px);padding:1px 4px">🌿 Stone-Pounded</span> -->
-      <span class="value-chip" style="font-size:clamp(5.5px,1vh,6.5px);padding:1px 4px">🚫 No Additives</span>
-      <span class="value-chip" style="font-size:clamp(5.5px,1vh,6.5px);padding:1px 4px">✨ Rich Essential Oils</span>
-      <span class="value-chip" style="font-size:clamp(5.5px,1vh,6.5px);padding:1px 4px">📦 250g</span>
-    </div>
-  </div>
-
-  <!-- Warm Human Touch Quote -->
-  <p style="font-family:var(--fs);font-size:clamp(6.5px,1.2vh,7.8px);font-style:italic;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,0.8);text-align:center;margin:1px 0 0 0">
-    &ldquo;Every pinch brings the authentic warmth and aroma of grandmother's kitchen.&rdquo;
-  </p>
-
 </div></div></div>
 
-<!-- SPREAD 06 — FLOUR COLLECTION -->
+<!-- SPREAD 06 — ALL-ROUNDER MASALA & BHAJANI GUIDE -->
+<div class="stf__item" style="--page-bg:url('Minimal luxury corporate background (cream, gold, subtle texture).png')"><div class="page catalog-page page-11">
+<div class="page-bg page-bg-split ov-light"></div><div class="page-inner-border"></div>
+<div class="page-content masala-guide-content">
+
+  <div style="text-align:center">
+    <p class="kicker masala-guide-kicker">॥ स्वादाचे रहस्य ॥ · Signature Blends</p>
+    <h2 class="masala-guide-title">All-Rounder Masale &amp; Bhajani</h2>
+    <div class="g-rule" style="margin:2px auto 0 auto;width:36px;opacity:0.6"></div>
+  </div>
+
+  <div class="masala-cards-col">
+    <!-- Kalyaani All Rounder Kitchen Masala -->
+    <div class="masala-card">
+      <div class="masala-card-head">
+        <p class="masala-title">Kalyaani All Rounder Kitchen Masala</p>
+        <span class="dist-rate-tag">Dist. ₹405 / 250g</span>
+      </div>
+      <p class="masala-copy">
+        Kalyaani All Rounder Kitchen Masala is a unique blend of various red chillies and all types of garam masalas, meticulously combined in perfect ratios. It is designed to be versatile, allowing you to cook a wide range of dishes — vegetables, curries, sabjis, fish recipes, chicken, mutton, sambaar, and more — without needing to add any additional garam masala or chilli powders for color, aroma, or taste.
+      </p>
+    </div>
+
+    <!-- Kalyaani All Rounder Goda Masala -->
+    <div class="masala-card accent-rust">
+      <div class="masala-card-head">
+        <p class="masala-title">Kalyaani All Rounder Goda Masala</p>
+        <span class="dist-rate-tag">Dist. ₹427.50 / 250g</span>
+      </div>
+      <p class="masala-copy">
+        Kalyaani All Rounder Goda Masala is a unique blend of various red chillies and all types of garam masalas &amp; authentic Goda Masala ingredients, meticulously combined in perfect ratios. It is designed to be versatile, allowing you to cook a wide range of dishes — vegetables, curries, sabjis, sambaar, and more — without needing to add any additional garam masala or chilli powders for color, aroma, &amp; taste.
+      </p>
+    </div>
+  </div>
+
+  <div class="page-number">06</div>
+</div></div></div>
+
+<div class="stf__item" style="--page-bg:url('Minimal luxury corporate background (cream, gold, subtle texture).png')"><div class="page catalog-page page-12">
+<div class="page-bg page-bg-split ov-light"></div><div class="page-inner-border"></div>
+<div class="page-content masala-guide-content">
+
+  <div class="masala-cards-col">
+    <!-- Kalyaani All Rounder Kanda-Lasoon Masala -->
+    <div class="masala-card">
+      <div class="masala-card-head">
+        <p class="masala-title">Kalyaani All Rounder Kanda-Lasoon Masala</p>
+        <span class="dist-rate-tag">Dist. ₹360 / 250g</span>
+      </div>
+      <p class="masala-copy">
+        Kalyaani All Rounder Kanda-Lasoon Masala is a unique blend of various red chillies and all types of garam masalas, meticulously combined with onion &amp; garlic, in perfect ratios. It is designed to be versatile, allowing you to cook a wide range of dishes — vegetables, curries, sabjis, fish recipes, chicken, mutton, sambaar, and more — without needing to add any additional garam masala or chilli powders for color, aroma, &amp; taste.
+      </p>
+    </div>
+
+    <!-- Kalyaani All Rounder Thalipeeth Bhajani -->
+    <div class="masala-card accent-rust">
+      <div class="masala-card-head">
+        <p class="masala-title">Kalyaani All Rounder Thalipeeth Bhajani</p>
+        <span class="dist-rate-tag">Dist. ₹405 / 1Kg</span>
+      </div>
+      <p class="masala-copy">
+        Kalyaani All Rounder Thalipeeth Bhajani is a unique blend of various grains, pulses and all types of garam masala, meticulously combined in perfect ratios. It is designed to be versatile, allowing you to cook a wide range of thalipeeths — onion thalipeeth, vegetable thalipeeth, and more — without needing to add any additional garam masala for color, aroma, or taste. Add <strong>Kalyaani All Rounder Kitchen Masala</strong> for red chilli-based thalipeeth, or you can make green chilli-based thalipeeth also by using green chillies. Add salt as per requirement.
+      </p>
+    </div>
+  </div>
+
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;padding-top:2px">
+    <span style="font-family:var(--fs);font-size:clamp(6.2px,1.1vh,7.6px);color:var(--muted);font-style:italic">100% Natural · Zero Artificial Colors or Preservatives</span>
+    <div class="page-number">06</div>
+  </div>
+</div></div></div>
+
+<!-- SPREAD 07 — FLOUR COLLECTION -->
 <div class="stf__item" style="--page-bg:url('chakki.jpeg')"><div class="page catalog-page page-19">
 <div class="page-bg page-bg-split ov-light"></div><div class="page-inner-border"></div>
 <div class="page-content">
@@ -1380,7 +1417,7 @@ This belief defines the cow as the Nation's Establishment
     <div class="image-slot is-product" style="background-image:url('downloaded_images/jowar.png')"><div class="slot-label">Jowar</div></div>
     <div class="image-slot is-product" style="background-image:url('downloaded_images/flex seed.png')"><div class="slot-label">Jawas (Flaxseed)</div></div>
   </div>
-  <div class="page-number" style="color:rgba(232,201,122,.5)">06</div>
+  <div class="page-number" style="color:rgba(232,201,122,.5)">07</div>
 </div></div></div>
 
 <div class="stf__item" style="--page-bg:url('chakki.jpeg')"><div class="page catalog-page page-20">
@@ -1398,7 +1435,7 @@ This belief defines the cow as the Nation's Establishment
   </div>
 </div></div></div>
 
-<!-- SPREAD 07 — RICE COLLECTION -->
+<!-- SPREAD 08 — RICE COLLECTION -->
 <div class="stf__item" style="--page-bg:url('field-grass.jpeg')"><div class="page catalog-page page-21">
 <div class="page-bg page-bg-split ov-med"></div><div class="page-inner-border"></div>
 <div class="page-content">
@@ -1417,7 +1454,7 @@ This belief defines the cow as the Nation's Establishment
     <div class="image-slot is-product" style="background-image:url('downloaded_images/idli rice.png')"><div class="slot-label">Idli Rice</div></div>
     <div class="image-slot is-product" style="background-image:url('downloaded_images/Semi Polished Indrayni rice.png')"><div class="slot-label">Semi Polished Indrayani</div></div>
   </div>
-  <div class="page-number" style="color:rgba(232,201,122,.5)">07</div>
+  <div class="page-number" style="color:rgba(232,201,122,.5)">08</div>
 </div></div></div>
 
 <div class="stf__item" style="--page-bg:url('field-grass.jpeg')"><div class="page catalog-page page-22">
@@ -1437,7 +1474,7 @@ This belief defines the cow as the Nation's Establishment
   </div>
 </div></div></div>
 
-<!-- SPREAD 08 — PULSES COLLECTION -->
+<!-- SPREAD 09 — PULSES COLLECTION -->
 <div class="stf__item" style="--page-bg:url('har.jpeg')"><div class="page catalog-page page-23">
 <div class="page-bg page-bg-split ov-med"></div><div class="page-inner-border"></div>
 <div class="page-content">
@@ -1461,7 +1498,7 @@ This belief defines the cow as the Nation's Establishment
     <div class="image-slot is-product" style="background-image:url('downloaded_images/chavali.png')"><div class="slot-label">Chavali</div></div>
     <div class="image-slot is-product" style="background-image:url('downloaded_images/Peanuts.png')"><div class="slot-label">Peanut</div></div>
   </div>
-  <div class="page-number" style="color:rgba(232,201,122,.5)">08</div>
+  <div class="page-number" style="color:rgba(232,201,122,.5)">09</div>
 </div></div></div>
 
 <div class="stf__item" style="--page-bg:url('har.jpeg')"><div class="page catalog-page page-24">
@@ -1483,7 +1520,7 @@ This belief defines the cow as the Nation's Establishment
   </div>
 </div></div></div>
 
-<!-- SPREAD 09 — SOAP COLLECTION -->
+<!-- SPREAD 10 — SOAP COLLECTION -->
 <div class="stf__item" style="--page-bg:url('Organic Neem Tulsi Soap.png')"><div class="page catalog-page page-27">
 <div class="page-bg page-bg-split ov-light"></div><div class="page-inner-border"></div>
 <div class="page-content">
@@ -1497,7 +1534,7 @@ This belief defines the cow as the Nation's Establishment
     <div class="image-slot is-product" style="background-image:url('downloaded_images/aloe vera soap.png')"><div class="slot-label">Aloe Vera</div></div>
     <div class="image-slot is-product" style="background-image:url('Untitled design (2)/17.png')"><div class="slot-label">Soap Gift Box</div></div>
   </div>
-  <div class="page-number" style="color:rgba(232,201,122,.5)">09</div>
+  <div class="page-number" style="color:rgba(232,201,122,.5)">10</div>
 </div></div></div>
 
 <div class="stf__item" style="--page-bg:url('Organic Neem Tulsi Soap.png')"><div class="page catalog-page page-28">
@@ -1518,7 +1555,7 @@ This belief defines the cow as the Nation's Establishment
   </div>
 </div></div></div>
 
-<!-- SPREAD 10 — WHY CHOOSE KALYAANI -->
+<!-- SPREAD 11 — WHY CHOOSE KALYAANI -->
 <div class="stf__item" style="--page-bg:url('jungle.jpeg')"><div class="page catalog-page page-29">
 <div class="page-bg page-bg-split ov-med"></div><div class="page-inner-border"></div>
 <div class="page-content">
@@ -1531,7 +1568,7 @@ This belief defines the cow as the Nation's Establishment
     <div class="usp-item"><span class="usp-icon">🏺</span><div><p class="usp-label">Traditional</p><p class="usp-desc">Ancient methods, modern hygiene.</p></div></div>
     <div class="usp-item"><span class="usp-icon">🔬</span><div><p class="usp-label">Lab-Tested</p><p class="usp-desc">Third-party purity verified.</p></div></div>
   </div>
-  <div class="page-number" style="color:rgba(232,201,122,.5)">10</div>
+  <div class="page-number" style="color:rgba(232,201,122,.5)">11</div>
 </div></div></div>
 
 <div class="stf__item" style="--page-bg:url('jungle.jpeg')"><div class="page catalog-page page-30">
@@ -1546,7 +1583,7 @@ This belief defines the cow as the Nation's Establishment
   </div>
 </div></div></div>
 
-<!-- SPREAD 11 — MANUFACTURING PROCESS -->
+<!-- SPREAD 12 — MANUFACTURING PROCESS -->
 <div class="stf__item" style="--page-bg:url('Crystal-clear flowing river with greenery.png')"><div class="page catalog-page page-31">
 <div class="page-bg page-bg-split ov-text"></div><div class="page-inner-border"></div>
 <div class="page-content">
@@ -1558,7 +1595,7 @@ This belief defines the cow as the Nation's Establishment
     <!-- <div class="process-step"><span class="step-num">02</span><div><p class="step-title">Careful Processing</p><p class="step-desc">Traditional bilona churning, stone grinding, and cold-pressing methods.</p></div></div> -->
     <div class="process-step"><span class="step-num">03</span><div><p class="step-title">Quality Control</p><p class="step-desc">Every batch tasted, lab-tested, and approved before packaging.</p></div></div>
   </div>
-  <div class="page-number" style="color:rgba(232,201,122,.5)">11</div>
+  <div class="page-number" style="color:rgba(232,201,122,.5)">12</div>
 </div></div></div>
 
 <div class="stf__item" style="--page-bg:url('Crystal-clear flowing river with greenery.png')"><div class="page catalog-page page-32">
@@ -1573,7 +1610,7 @@ This belief defines the cow as the Nation's Establishment
   </div>
 </div></div></div>
 
-<!-- SPREAD 12 — PRODUCT RATE LIST (FULL SPREAD: PAGES 23 & 24) -->
+<!-- SPREAD 13 — PRODUCT RATE LIST (FULL SPREAD: PAGES 25 & 26) -->
 <div class="stf__item" style="--page-bg:url('downloaded_images/price list.png')"><div class="page catalog-page page-33 rate-sheet-page">
 <div class="page-bg page-bg-split"></div><div class="page-inner-border"></div>
 <div class="page-content"></div></div></div>
@@ -1582,7 +1619,7 @@ This belief defines the cow as the Nation's Establishment
 <div class="page-bg page-bg-split"></div><div class="page-inner-border"></div>
 <div class="page-content"></div></div></div>
 
-<!-- SPREAD 13 — CONTACT -->
+<!-- SPREAD 14 — CONTACT -->
 <div class="stf__item" style="--page-bg:url('Minimal luxury corporate background (cream, gold, subtle texture).png')"><div class="page catalog-page page-35">
 <div class="page-bg page-bg-split ov-text"></div><div class="page-inner-border"></div>
 <div class="page-content" style="justify-content:flex-start;padding-top:clamp(14px,3vw,22px)">
@@ -1594,7 +1631,7 @@ This belief defines the cow as the Nation's Establishment
     <div class="enquiry-box"><h3>Dealer Enquiry</h3><p>Looking to stock our products? We welcome retail partners across India. Competitive margins and marketing support provided.</p></div>
     <div class="enquiry-box"><h3>Distributor Enquiry</h3><p>Interested in wholesale distribution? Exclusive territory rights in select regions. Contact us for minimum order details.</p></div>
   </div>
-  <div class="page-number" style="margin-top:auto">13</div>
+  <div class="page-number" style="margin-top:auto">14</div>
 </div></div></div>
 
 <div class="stf__item" style="--page-bg:url('Minimal luxury corporate background (cream, gold, subtle texture).png')"><div class="page catalog-page page-36">
@@ -1615,7 +1652,7 @@ This belief defines the cow as the Nation's Establishment
   </div>
 </div></div></div>
 
-<!-- SPREAD 14 — THANK YOU -->
+<!-- SPREAD 15 — THANK YOU -->
 <div class="stf__item" style="--page-bg:url('end-bg.jpg')"><div class="page catalog-page page-37">
 <div class="page-bg page-bg-split ov-light"></div><div class="page-inner-border"></div>
 <div class="page-content" style="justify-content:flex-start;align-items:center;padding:clamp(8px,1.8vw,14px)">
@@ -1637,7 +1674,7 @@ This belief defines the cow as the Nation's Establishment
     <div style="display:flex;align-items:center;justify-content:space-between;gap:6px">
       <span style="width:16px"></span>
       <p class="kicker" style="text-align:center;letter-spacing:2px;color:var(--rust);margin:0;font-size:clamp(6px,1.1vh,7.5px)">॥ कृतज्ञता ॥ · With Gratitude</p>
-      <span style="font-family:var(--fs);color:rgba(168,67,31,.65);font-size:clamp(8px,1.4vh,10px);letter-spacing:2px">14</span>
+      <span style="font-family:var(--fs);color:rgba(168,67,31,.65);font-size:clamp(8px,1.4vh,10px);letter-spacing:2px">15</span>
     </div>
     <p class="body-copy" style="text-align:center;margin:1px 0;font-size:clamp(6.8px,1.25vh,8.6px);line-height:1.3;color:#2e1d13;font-weight:400">
       Thank you for exploring Kalyaani. We hope our products bring warmth, health, and a little more joy to your table.
@@ -1699,12 +1736,14 @@ This belief defines the cow as the Nation's Establishment
         const rateSpreadBar = document.getElementById('rateSpreadBar');
         const navHint = document.getElementById('navHint');
 
+        const RATE_SPREAD_START = 24;
+
         function updateUI() {
             const topNum = spreadStart + 1;
             const bottomNum = Math.min(spreadStart + 2, totalPages);
             indicator.textContent = `${topNum}-${bottomNum} / ${totalPages}`;
             progressFill.style.width = `${(bottomNum / totalPages) * 100}%`;
-            const isRateSpread = spreadStart === 22;
+            const isRateSpread = spreadStart === RATE_SPREAD_START;
             bookEl.classList.toggle('is-rate-spread', isRateSpread);
             if (rateSpreadBar) rateSpreadBar.hidden = !isRateSpread;
             if (navHint) navHint.hidden = isRateSpread;
@@ -1942,7 +1981,7 @@ This belief defines the cow as the Nation's Establishment
             dragState = null;
             if (maxDelta < 6) {
                 removeLeaf();
-                if (spreadStart === 22) openRateSheetModal('sheet');
+                if (spreadStart === RATE_SPREAD_START) openRateSheetModal('sheet');
                 return;
             }
             const complete = progress > 0.26;
